@@ -1,0 +1,16 @@
+[general]
+framerate = 60
+bars = 8
+show_unused_bars = 0
+
+[input]
+method = pulse
+source = auto
+
+[output]
+method = raw
+raw_target = /dev/stdout
+data_format = ascii
+ascii_max_range = 8
+bar_delimiter = " "
+bar_width = 2

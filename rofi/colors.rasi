@@ -1,0 +1,52 @@
+* {
+    primary: #f9e2af;
+    primary-fixed: #b7aa96;
+    primary-fixed-dim: #4f5265;
+    on-primary: #161622;
+    on-primary-fixed: #313344;
+    on-primary-fixed-variant: #4f5265;
+    primary-container: #313344;
+    on-primary-container: #b7aa96;
+    
+    secondary: #6e7184;
+    secondary-fixed: #f8e1af;
+    secondary-fixed-dim: #6e7184;
+    on-secondary: #161622;
+    on-secondary-fixed: #313344;
+    on-secondary-fixed-variant: #4f5265;
+    secondary-container: #f9e2af;
+    on-secondary-container: #f8e1af;
+    
+    tertiary: #b7aa96;
+    tertiary-fixed: #f8e1af;
+    tertiary-fixed-dim: #b7aa96;
+    on-tertiary: #313344;
+    on-tertiary-fixed: #161622;
+    on-tertiary-fixed-variant: #4f5265;
+    tertiary-container: #4f5265;
+    on-tertiary-container: #f8e1af;
+    
+    error: #ffb4ab;
+    on-error: #690005;
+    error-container: #93000a;
+    on-error-container: #ffdad6;
+    
+    surface: #161622;
+    on-surface: #f8e1af;
+    on-surface-variant: #6e7184;
+    outline: #6e7184;
+    outline-variant: #313344;
+    shadow: #000000;
+    scrim: #000000;
+    inverse-surface: #f8e1af;
+    inverse-on-surface: #313344;
+    inverse-primary: #4f5265;
+    
+    surface-dim: #161622;
+    surface-bright: #4f5265;
+    surface-container-lowest: #161622;
+    surface-container-low: #313344;
+    surface-container: #4f5265;
+    surface-container-high: #6e7184;
+    surface-container-highest: #4f5265;
+}
